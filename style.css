@@ -326,3 +326,18 @@ body.modal-open { overflow: hidden; }
  .shop-copy>p:not(.eyebrow):not(.fine-print) { font-size: 18px; }
  .footer-links { width: 100%; gap: 20px; font-size: 12px; }
 }
+
+
+.maintenance-credit {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.65rem;
+  color: #58585d;
+  font-size: 0.8125rem;
+  line-height: 1.4;
+}
+.maintenance-credit a { display: inline-block; }
+.maintenance-credit img { display: block; width: 6.5rem; height: auto; }
+.maintenance-credit a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+.footer-bottom { align-items: center; flex-wrap: wrap; }
